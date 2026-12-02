@@ -85,7 +85,7 @@ export function Footer({ showConcept, onHome = true }: { showConcept: boolean; o
         <div className="mt-16 flex flex-col gap-2 border-t border-limestone/15 pt-6 text-[0.875rem] text-limestone/80 sm:flex-row sm:items-center sm:justify-between">
           <p>{t.footer.rights}</p>
           {showConcept && <p>{t.footer.concept}</p>}
-          <p>
+          <p className="sm:pr-16">
             Built and operated by{" "}
             <a href="https://leeenterprisesunlimited.com" target="_blank" rel="noopener" className="underline underline-offset-4">
               Lee Enterprises Unlimited

@@ -7,7 +7,6 @@ import { ContactPage } from "@/components/sections/ContactPage";
 import { FinalCta } from "@/components/sections/FinalCta";
 import { JsonLd } from "@/components/JsonLd";
 import { breadcrumbSchema } from "@/lib/schema";
-import { isLive } from "@/lib/site";
 import { pageMeta } from "@/lib/seo";
 
 const title = "Contact Casa Esmeralda | Vacation Rental in Herradura";
@@ -29,7 +28,7 @@ export default function Contact() {
         <ContactPage />
         <FinalCta />
       </main>
-      <Footer showConcept={!isLive} onHome={false} />
+      <Footer onHome={false} />
       <MobileBar />
       <BackToTop />
     </>

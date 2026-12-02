@@ -16,7 +16,6 @@ import { Faq } from "@/components/sections/Faq";
 import { FinalCta } from "@/components/sections/FinalCta";
 import { JsonLd } from "@/components/JsonLd";
 import { faqSchema, vacationRentalSchema } from "@/lib/schema";
-import { isLive } from "@/lib/site";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata: Metadata = pageMeta({
@@ -49,7 +48,7 @@ export default function HomePage() {
         <Faq />
         <FinalCta />
       </main>
-      <Footer showConcept={!isLive} />
+      <Footer />
       <MobileBar />
       <BackToTop />
     </>

@@ -3,7 +3,6 @@ import Image from "next/image";
 import { Nav } from "@/components/layout/Nav";
 import { Footer } from "@/components/layout/Footer";
 import { NotFoundCopy } from "@/components/sections/NotFoundCopy";
-import { isLive } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Page not found | Casa Esmeralda",
@@ -24,7 +23,7 @@ export default function NotFound() {
           </div>
         </div>
       </main>
-      <Footer showConcept={!isLive} onHome={false} />
+      <Footer onHome={false} />
     </>
   );
 }

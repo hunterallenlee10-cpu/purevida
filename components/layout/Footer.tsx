@@ -8,7 +8,7 @@ import { useLang } from "@/components/providers/LanguageProvider";
 import { business } from "@/lib/business";
 import { messageHref } from "@/lib/contact";
 
-export function Footer({ showConcept, onHome = true }: { showConcept: boolean; onHome?: boolean }) {
+export function Footer({ onHome = true }: { onHome?: boolean }) {
   const { t } = useLang();
   const href = (id: string) => (onHome ? `#${id}` : `/#${id}`);
   return (
@@ -84,7 +84,6 @@ export function Footer({ showConcept, onHome = true }: { showConcept: boolean; o
 
         <div className="mt-16 flex flex-col gap-2 border-t border-limestone/15 pt-6 text-[0.875rem] text-limestone/80 sm:flex-row sm:items-center sm:justify-between">
           <p>{t.footer.rights}</p>
-          {showConcept && <p>{t.footer.concept}</p>}
           <p className="sm:pr-16">
             Built and operated by{" "}
             <a href="https://leeenterprisesunlimited.com" target="_blank" rel="noopener" className="underline underline-offset-4">

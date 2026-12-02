@@ -156,7 +156,6 @@ export const es: Copy = {
     airbnbLabel: "Casa Esmeralda Ridge en Airbnb",
     instagramLabel: "Pura Vida Sloth Escapes en Instagram",
     rights: "© 2026 Pura Vida Sloth Escapes",
-    concept: "Vista previa conceptual por Lee Enterprises Unlimited.",
     backToTop: "Volver arriba",
   },
   contact: {
